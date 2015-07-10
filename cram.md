@@ -19,5 +19,6 @@ By default, cram returns a string with max length 16. However, we can adjust thi
 By default, cram uses an ellipsis for the replacement character, but you can choose another string. Specify the replacement string in the replacement field of the opts object, and cram will adjust accordingly. For example, if we want to use a string consisting of two periods as the replacement instead, we just have to:
 
 ```javascript
-"splitViewController:willHideViewController:withBarButtonItem:forPopoverController:".cram(8, { replacement: '..'}); //"splitV.."
+"splitViewController:willHideViewController:withBarButtonItem:forPopoverController:".cram(8, { replacement: '..'});
+//"splitV.."
 ```
